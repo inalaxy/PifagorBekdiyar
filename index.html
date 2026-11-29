@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="kaa">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#08111f">
+<title>PIFAGOR LAB — Turmıslıq geometriya</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="ambient ambient-a"></div><div class="ambient ambient-b"></div>
+<header class="topbar">
+  <a class="brand" href="#" aria-label="Pifagor Lab bas bet"><span class="brand-mark">P</span><span><b>PIFAGOR <i>LAB</i></b><small>REAL LIFE · RIGHT TRIANGLES</small></span></a>
+  <div class="top-actions"><span class="offline"><span></span> INTERNET KEREK EMES</span><button class="icon-btn" id="presentation" title="Prezentaciya rejimi">⛶</button></div>
+</header>
+<main>
+  <section class="hero">
+    <div class="eyebrow"><span class="eyebrow-line"></span> PITAGOR TEOREMASI · REAL TURMISTA</div>
+    <h1>Geometriyanı <em>turmısqa</em> alıp kel.</h1>
+    <p class="hero-copy">Jaǵdaydı tańla. Ólshemlerdi kirgiz. Juwap hám material bahasın esapla.</p>
+    <div class="formula"><span>a² + b² = c²</span><small>TEOREMA</small></div>
+  </section>
+
+  <section class="workspace">
+    <div class="section-head"><div><div class="eyebrow">MÁSELELER KITAPXANASI</div><h2>Ne esaplaw kerek?</h2></div><span class="count" id="scenarioCount">08 SITUATION</span></div>
+    <div class="floating-stage" id="scenarioGrid">
+      <button class="scenario s1" data-id="ladder"><span class="card-number">01 / JETIW</span><span class="card-diagram"><svg viewBox="0 0 100 66" aria-hidden="true"><path d="M12 55H88M24 55V8M24 8L78 55M19 17L29 17M27 26L37 26M35 35L45 35M43 44L53 44"/><text x="7" y="32">h</text><text x="49" y="63">x</text></svg></span><b>Basqısh (lestnica)</b><small>Qaysı uzınlıqtaǵı basqısh kerek?</small><span class="card-arrow">↗</span></button>
+      <button class="scenario s2" data-id="room"><span class="card-number">02 / ÓLSHEW</span><span class="card-diagram"><svg viewBox="0 0 100 66" aria-hidden="true"><path d="M15 12H82V55H15Z M15 12L82 55"/><text x="45" y="9">↗</text></svg></span><b>Úy ishiniń diagonali</b><small>Búrişten búrişke shekem</small><span class="card-arrow">↗</span></button>
+      <button class="scenario s3" data-id="roof"><span class="card-number">03 / QURÍLÍS</span><span class="card-diagram"><svg viewBox="0 0 100 66" aria-hidden="true"><path d="M12 55H88L50 10Z M50 10V55"/><text x="54" y="35">c</text></svg></span><b>Shatır tiregi</b><small>Qıya tirektiń uzınlıǵı</small><span class="card-arrow">↗</span></button>
+      <button class="scenario s4" data-id="corner"><span class="card-number">04 / TEKSERIW</span><span class="card-diagram"><svg viewBox="0 0 100 66" aria-hidden="true"><path d="M18 54V12H80V54Z M18 12L80 54"/><path d="M18 43H29V54"/><text x="43" y="29">90°?</text></svg></span><b>90° múyeshti tekseriw</b><small>3–4–5 usılı hám basqa ólshemler</small><span class="card-arrow">↗</span></button>
+      <button class="scenario s5" data-id="ramp"><span class="card-number">05 / JOL</span><span class="card-diagram"><svg viewBox="0 0 100 66" aria-hidden="true"><path d="M12 55H87V18L12 55Z M12 45H22V55"/><text x="47" y="28">↗</text></svg></span><b>Rampa uzınlıǵı</b><small>Biyiklikten gorizontal aralıqqa</small><span class="card-arrow">↗</span></button>
+      <button class="scenario s6" data-id="brace"><span class="card-number">06 / USTALÍQ</span><span class="card-diagram"><svg viewBox="0 0 100 66" aria-hidden="true"><path d="M18 10H82V56H18Z M18 56L82 10"/><circle cx="18" cy="10" r="3"/><circle cx="82" cy="56" r="3"/></svg></span><b>Diagonal tirew</b><small>Qaptal tirewshi aǵash / profil</small><span class="card-arrow">↗</span></button>
+      <button class="scenario s7" data-id="distance"><span class="card-number">07 / ARALÍQ</span><span class="card-diagram"><svg viewBox="0 0 100 66" aria-hidden="true"><path d="M14 52H82V12L14 52Z"/><circle cx="14" cy="52" r="3"/><circle cx="82" cy="12" r="3"/><text x="44" y="61">d</text></svg></span><b>Tuwrı sızıqlı aralıq</b><small>Eki baǵıttaǵı jıljıwdan</small><span class="card-arrow">↗</span></button>
+      <button class="scenario s8" data-id="fit"><span class="card-number">08 / SIYÍW</span><span class="card-diagram"><svg viewBox="0 0 100 66" aria-hidden="true"><path d="M28 8V58M72 8V58M28 8H72M28 58H72M28 58L72 8"/><path d="M45 23L52 16L59 23"/></svg></span><b>Diagonalǵa sıya ma?</b><small>Esik, júk yamasa buyım</small><span class="card-arrow">↗</span></button>
+    </div>
+  </section>
+
+  <section class="calculator hidden" id="calculator">
+    <div class="calc-heading"><button class="back-btn" id="back">← Barlıq máseleler</button><div class="eyebrow" id="calcTag">REAL-LIFE CALCULATOR</div><h2 id="calcTitle">Basqısh uzınlıǵı</h2><p id="calcDescription"></p></div>
+    <div class="calc-layout">
+      <div class="input-panel">
+        <div class="panel-label">ÓLSHEMLERDI KIRGIZIŃ</div>
+        <div id="fields" class="fields"></div>
+        <div class="unit-row"><label for="unit">Ólshem birligi</label><select id="unit"><option value="m">Metr (m)</option><option value="cm">Santimetr (cm)</option><option value="ft">Foot (ft)</option></select></div>
+        <div class="hint" id="calcHint"></div>
+      </div>
+      <div class="result-panel">
+        <div class="panel-label">PITAGOR ESABI</div>
+        <div class="diagram-wrap">
+          <svg id="triangle" viewBox="0 0 420 260" role="img" aria-label="Tuwrı múyeshli úshmúyeshlik diagramması">
+            <defs><linearGradient id="triFill" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#37d8c0" stop-opacity=".2"/><stop offset="1" stop-color="#58a7ff" stop-opacity=".04"/></linearGradient></defs>
+            <path id="triArea" d="M55 210 L55 35 L350 210 Z" fill="url(#triFill)" stroke="#37d8c0" stroke-width="2.5"/>
+            <path d="M55 190 H75 V210" fill="none" stroke="#f7c66a" stroke-width="2"/>
+            <text id="labelA" x="34" y="125" fill="#b6c8dc" font-size="13" text-anchor="end">a</text>
+            <text id="labelB" x="200" y="235" fill="#b6c8dc" font-size="13" text-anchor="middle">b</text>
+            <text id="labelC" x="220" y="105" fill="#37d8c0" font-size="15" font-weight="700" text-anchor="middle">c</text>
+          </svg>
+        </div>
+        <div class="equation" id="equation">a² + b² = c²</div>
+        <div class="answer-label">NÁTIYJE</div>
+        <div class="answer" id="answer">—</div>
+        <div class="answer-sub" id="answerSub">Ólshemlerdi kirgiziń.</div>
+        <div class="breakdown" id="breakdown"></div>
+        <button class="copy-btn" id="copy">Nátiyjeni kóshir ↗</button>
+      </div>
+    </div>
+    <section class="material-panel" aria-labelledby="materialTitle">
+      <div class="material-head"><div><div class="eyebrow">QOSÍMSHA ESAP</div><h3 id="materialTitle">Material hám bahası</h3><p>Material atın hám óz bahasıńdı jaz. Juwap avtomat esaplanadı.</p></div><span class="material-icon">＋</span></div>
+      <div class="material-fields">
+        <div class="field"><label for="materialName">Material atı</label><input id="materialName" type="text" placeholder="Mısalı: aǵash, temir, beton"></div>
+        <div class="field"><label for="materialUnit">Qanday birlikte satıladı?</label><select id="materialUnit"><option value="m">Metr (m)</option><option value="m2">Kvadrat metr (m²)</option><option value="m3">Kub metr (m³)</option><option value="kg">Kilogram (kg)</option><option value="pcs">Danalap</option></select></div>
+        <div class="field"><label for="materialQty">Kerekli muǵdar</label><input id="materialQty" type="number" min="0" step="any" placeholder="Avtomat yamasa ózińiz kirgiziń"></div>
+        <div class="field"><label for="materialPrice">1 birlik bahası</label><input id="materialPrice" type="number" min="0" step="any" placeholder="Mısalı: 30000"></div>
+        <div class="field"><label for="materialWaste">Qosımsha zapas</label><select id="materialWaste"><option value="0">0%</option><option value="5" selected>5%</option><option value="10">10%</option><option value="15">15%</option></select></div>
+        <div class="field"><label for="materialCurrency">Valyuta</label><select id="materialCurrency"><option value="UZS">UZS</option><option value="USD">USD</option><option value="EUR">EUR</option><option value="KZT">KZT</option></select></div>
+      </div>
+      <p class="material-hint" id="materialHint">Metr tańlansa, geometriyalıq uzınlıq avtomat qoyıladı. Basqa birlikler ushın muǵdardı ózińiz kirgiziń.</p>
+      <div class="cost-result"><div><span>JÁMI BAHASI</span><strong id="materialTotal">—</strong></div><small id="materialBreakdown">Material hám bahasın kirgiziń.</small></div>
+    </section>
+    <div class="safety-note" id="safetyNote">Esap — joybarlawǵa járdemshi. Qurılıs jumısında jük kóteriw qábiletin, materialdı hám qáwipsizlik normaların bólek tekseriń.</div>
+  </section>
+</main>
+<footer><span> PIFAGOR LAB <b>·</b> a² + b² = c²</span><span>OFFLINE · QURÍLÍS HÁM TURMÍSLÍQ ESAPLAR</span></footer>
+<script src="app.js"></script>
+</body></html>
